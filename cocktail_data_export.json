@@ -1,0 +1,345 @@
+{
+    "cocktails": [
+        {
+            "name": "Moscow Mule",
+            "description": "Erfrischender Cocktail mit Wodka, Ingwerbier und Limette",
+            "tags": [
+                "erfrischend",
+                "klassisch"
+            ],
+            "price": 8.5,
+            "ice": "ICE_CUBES",
+            "glass": "Highball Glas",
+            "ingredients": [
+                {
+                    "name": "Wodka",
+                    "amount": 4,
+                    "unit": "CL"
+                },
+                {
+                    "name": "Limettensaft",
+                    "amount": 2,
+                    "unit": "CL"
+                },
+                {
+                    "name": "Soda",
+                    "amount": 10,
+                    "unit": "CL"
+                }
+            ],
+            "garnishes": [
+                {
+                    "name": "Limettenscheibe",
+                    "amount": 1
+                },
+                {
+                    "name": "Minzzweig",
+                    "amount": 1,
+                    "optional": true
+                }
+            ]
+        },
+        {
+            "name": "Gin Tonic",
+            "description": "Klassischer Gin Tonic mit frischer Limette",
+            "tags": [
+                "klassisch",
+                "erfrischend"
+            ],
+            "price": 7.5,
+            "ice": "ICE_CUBES",
+            "glass": "Highball Glas",
+            "ingredients": [
+                {
+                    "name": "Gin",
+                    "amount": 4,
+                    "unit": "CL"
+                },
+                {
+                    "name": "Tonic Water",
+                    "amount": 12,
+                    "unit": "CL"
+                }
+            ],
+            "garnishes": [
+                {
+                    "name": "Limettenscheibe",
+                    "amount": 1
+                }
+            ]
+        },
+        {
+            "name": "Mojito",
+            "description": "Kubanischer Klassiker mit Rum, Minze und Limette",
+            "tags": [
+                "tropisch",
+                "erfrischend"
+            ],
+            "price": 9.0,
+            "ice": "ICE_CRUSHED",
+            "glass": "Highball Glas",
+            "ingredients": [
+                {
+                    "name": "Minze",
+                    "amount": 8,
+                    "unit": "PIECE"
+                },
+                {
+                    "name": "Limettensaft",
+                    "amount": 2,
+                    "unit": "CL"
+                },
+                {
+                    "name": "Zuckersirup",
+                    "amount": 2,
+                    "unit": "CL"
+                },
+                {
+                    "name": "Rum",
+                    "amount": 5,
+                    "unit": "CL"
+                },
+                {
+                    "name": "Soda",
+                    "amount": 8,
+                    "unit": "CL"
+                }
+            ],
+            "garnishes": [
+                {
+                    "name": "Minzzweig",
+                    "amount": 1
+                },
+                {
+                    "name": "Limettenscheibe",
+                    "amount": 1
+                }
+            ]
+        },
+        {
+            "name": "Margarita",
+            "description": "Klassischer Tequila-Cocktail mit Triple Sec und Limette",
+            "tags": [
+                "klassisch",
+                "sauer"
+            ],
+            "price": 8.5,
+            "ice": "ICE_CUBES",
+            "glass": "Coupe Glas",
+            "ingredients": [
+                {
+                    "name": "Tequila",
+                    "amount": 4,
+                    "unit": "CL"
+                },
+                {
+                    "name": "Triple Sec",
+                    "amount": 2,
+                    "unit": "CL"
+                },
+                {
+                    "name": "Limettensaft",
+                    "amount": 2,
+                    "unit": "CL"
+                }
+            ],
+            "garnishes": [
+                {
+                    "name": "Limettenscheibe",
+                    "amount": 1
+                },
+                {
+                    "name": "Zitronenzeste",
+                    "amount": 1,
+                    "optional": true
+                }
+            ]
+        },
+        {
+            "name": "Cosmopolitan",
+            "description": "Eleganter Cocktail mit Wodka, Cranberry und Limette",
+            "tags": [
+                "elegant",
+                "fruchtig"
+            ],
+            "price": 9.5,
+            "ice": "ICE_CUBES",
+            "glass": "Martini Glas",
+            "ingredients": [
+                {
+                    "name": "Wodka",
+                    "amount": 4,
+                    "unit": "CL"
+                },
+                {
+                    "name": "Triple Sec",
+                    "amount": 1.5,
+                    "unit": "CL"
+                },
+                {
+                    "name": "Cranberry-Saft",
+                    "amount": 3,
+                    "unit": "CL"
+                },
+                {
+                    "name": "Limettensaft",
+                    "amount": 1,
+                    "unit": "CL"
+                }
+            ],
+            "garnishes": [
+                {
+                    "name": "Limettenscheibe",
+                    "amount": 1
+                }
+            ]
+        },
+        {
+            "name": "Old Fashioned",
+            "description": "Klassischer Whiskey-Cocktail mit Bitters und Zucker",
+            "tags": [
+                "klassisch",
+                "stark"
+            ],
+            "price": 10.0,
+            "ice": "ICE_CUBES",
+            "glass": "Old Fashioned Glas",
+            "ingredients": [
+                {
+                    "name": "Zuckersirup",
+                    "amount": 1,
+                    "unit": "CL"
+                },
+                {
+                    "name": "Bitters",
+                    "amount": 2,
+                    "unit": "DASH"
+                },
+                {
+                    "name": "Gin",
+                    "amount": 6,
+                    "unit": "CL"
+                }
+            ],
+            "garnishes": [
+                {
+                    "name": "Orangenscheibe",
+                    "amount": 1
+                },
+                {
+                    "name": "Cocktailkirsche",
+                    "amount": 1,
+                    "optional": true
+                }
+            ]
+        }
+    ],
+    "ingredients_master": [
+        {
+            "name": "Wodka",
+            "base_price": 15.99,
+            "volume": 70,
+            "unit": "CL"
+        },
+        {
+            "name": "Gin",
+            "base_price": 18.99,
+            "volume": 70,
+            "unit": "CL"
+        },
+        {
+            "name": "Rum",
+            "base_price": 16.99,
+            "volume": 70,
+            "unit": "CL"
+        },
+        {
+            "name": "Tequila",
+            "base_price": 19.99,
+            "volume": 70,
+            "unit": "CL"
+        },
+        {
+            "name": "Triple Sec",
+            "base_price": 12.99,
+            "volume": 50,
+            "unit": "CL"
+        },
+        {
+            "name": "Limettensaft",
+            "base_price": 0.5,
+            "volume": 2,
+            "unit": "CL"
+        },
+        {
+            "name": "Zitronensaft",
+            "base_price": 0.5,
+            "volume": 2,
+            "unit": "CL"
+        },
+        {
+            "name": "Cranberry-Saft",
+            "base_price": 1.5,
+            "volume": 100,
+            "unit": "CL"
+        },
+        {
+            "name": "Orangensaft",
+            "base_price": 0.8,
+            "volume": 100,
+            "unit": "CL"
+        },
+        {
+            "name": "Zuckersirup",
+            "base_price": 0.2,
+            "volume": 35,
+            "unit": "CL"
+        },
+        {
+            "name": "Soda",
+            "base_price": 0.3,
+            "volume": 33,
+            "unit": "CL"
+        },
+        {
+            "name": "Tonic Water",
+            "base_price": 0.5,
+            "volume": 25,
+            "unit": "CL"
+        },
+        {
+            "name": "Bitters",
+            "base_price": 8.99,
+            "volume": 1,
+            "unit": "DASH"
+        },
+        {
+            "name": "Minze",
+            "base_price": 0.1,
+            "volume": 1,
+            "unit": "PIECE"
+        }
+    ],
+    "glasses_master": [
+        {
+            "name": "Martini Glas",
+            "volume": 200,
+            "deposit": 2.5
+        },
+        {
+            "name": "Old Fashioned Glas",
+            "volume": 300,
+            "deposit": 2.0
+        },
+        {
+            "name": "Highball Glas",
+            "volume": 350,
+            "deposit": 1.5
+        },
+        {
+            "name": "Coupe Glas",
+            "volume": 150,
+            "deposit": 2.0
+        }
+    ]
+}

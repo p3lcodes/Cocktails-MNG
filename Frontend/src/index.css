@@ -1,0 +1,112 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+:root {
+  /* P3L Premium Minimalist: Dark Mode */
+  --bg-color: #080808;
+  --card-color: #111111;
+  --accent-color: #C5A059;
+  --accent-muted: #2A251A;
+  --accent-rgb: 197, 160, 89;
+  --text-primary: #FFFFFF;
+  --text-secondary: #888888;
+  --text-muted: #444444;
+  --nav-bg: rgba(8, 8, 8, 0.8);
+  --glass-bg: rgba(17, 17, 17, 0.4);
+  --glass-border: rgba(255, 255, 255, 0.05);
+  --shadow: 0 30px 60px rgba(0, 0, 0, 0.8);
+  --danger: #FF3B30;
+  --success: #34C759;
+}
+
+[data-theme='light'] {
+  --bg-color: #FFFFFF;
+  --card-color: #F8F8F8;
+  --accent-color: #8E6E37;
+  --accent-muted: #F9F5EC;
+  --accent-rgb: 142, 110, 55;
+  --text-primary: #000000;
+  --text-secondary: #666666;
+  --text-muted: #999999;
+  --nav-bg: rgba(255, 255, 255, 0.8);
+  --glass-bg: rgba(248, 248, 248, 0.4);
+  --glass-border: rgba(0, 0, 0, 0.05);
+  --shadow: 0 20px 40px rgba(0, 0, 0, 0.05);
+}
+
+@layer base {
+  body {
+    @apply bg-[var(--bg-color)] text-[var(--text-primary)] font-sans antialiased selection:bg-[var(--accent-color)] selection:text-black;
+    min-height: 100vh;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-serif {
+    @apply font-serif tracking-tight font-light;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-[var(--glass-bg)] border border-[var(--glass-border)] backdrop-blur-2xl rounded-3xl shadow-[var(--shadow)];
+  }
+
+  .btn-gold {
+    @apply px-10 py-5 rounded-full bg-[var(--accent-color)] text-black font-semibold uppercase tracking-[0.2em] text-[10px] transition-all hover:brightness-110 active:scale-95 shadow-2xl;
+  }
+
+  .btn-outline {
+    @apply px-10 py-5 rounded-full border border-[var(--text-primary)]/10 text-[var(--text-primary)] font-semibold uppercase tracking-[0.2em] text-[10px] transition-all hover:bg-[var(--text-primary)]/5 active:scale-95;
+  }
+
+  /* Professional Scrollbar */
+  ::-webkit-scrollbar {
+    width: 4px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: var(--text-muted);
+    border-radius: 10px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--text-secondary);
+  }
+}
+
+/* Minimalist Liquid visualization */
+.liquid {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: var(--accent-color);
+  border-radius: 0 0 100px 100px;
+  transition: height 0.6s cubic-bezier(0.16, 1, 0.3, 1), background 0.5s ease;
+  opacity: 0.8;
+}
+
+.liquid::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.4);
+}
+
+.thumb-control {
+  @apply h-16 w-16 rounded-full flex items-center justify-center bg-black/40 backdrop-blur-md border border-white/5 hover:border-white/20 active:scale-90 transition-all;
+}
